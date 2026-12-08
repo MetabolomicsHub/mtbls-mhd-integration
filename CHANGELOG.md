@@ -1,3 +1,9 @@
+## v1.0.5 (2026-12-08)
+
+### Fix
+
+- failure if there is no name or value for CvTermObject
+
 ## v1.0.4 (2026-11-05)
 
 ### Fix
