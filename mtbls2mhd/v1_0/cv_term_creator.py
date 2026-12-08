@@ -94,6 +94,8 @@ class OntologyTermCreator:
         else:
             source = ""
             accession = ""
+        if not name and not value:
+            return None
 
         return mhd_domain.CvTermValueObject(
             type_=type_,

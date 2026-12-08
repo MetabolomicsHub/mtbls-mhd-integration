@@ -412,13 +412,7 @@ def find_missing_mhd_files(working_dir: str = ".outputs"):
 def create_mhd_files(force_recreate: bool = False, working_dir: str = ".outputs"):
 
     study_ids = get_all_legacy_study_ids(reverse=False)
-    study_ids = [
-        "MTBLS12625",
-        "MTBLS13105",
-        "MTBLS10665",
-        "MTBLS13211",
-        "MTBLS14124",
-    ]
+    study_ids = ["MTBLS16783"]
     # study_ids = ["MTBLS8329"]
     limit = 2000000
     factory = Mtbls2MhdConvertorFactory()
